@@ -7,5 +7,4 @@ class Solution:
         result += resultList[len(resultList)-2]
         resultList.append(result) 
 
-        print(resultList)
        return resultList[n]
